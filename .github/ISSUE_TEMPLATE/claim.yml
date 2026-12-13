@@ -1,0 +1,23 @@
+name: Claim an idea
+description: Say you're working on a register idea, so nobody else starts the same thing.
+title: "Claim IDEA-"
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep the title as **Claim IDEA-123** (with the real number). The register page reads it and marks the idea as claimed.
+        A claim with no linked PR lapses after 14 days without activity. Comment here to keep it, or close it to let the idea go.
+        When you open the upstream PR, write **IDEA-123** in its description. The page then links the PR, and you can close this issue.
+  - type: textarea
+    id: plan
+    attributes:
+      label: What you'll try first
+      description: One or two lines. The idea's "First step" is a fine answer.
+    validations:
+      required: true
+  - type: input
+    id: fork
+    attributes:
+      label: Branch or draft PR (optional)
+      placeholder: https://github.com/you/mutinybim/tree/idea-123
