@@ -8,7 +8,7 @@ permissions:
   actions: read
 engine:
   id: copilot
-  model: gpt-6-luna
+model-routing: false
 network: defaults
 timeout-minutes: 5
 max-turns: 5
