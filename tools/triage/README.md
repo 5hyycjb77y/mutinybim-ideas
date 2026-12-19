@@ -1,5 +1,28 @@
 # Ideas triage pilot
 
+## Deterministic preview
+
+Once the workflow is on the default branch, choose **Actions → Ideas triage preview (no AI) → Run workflow**.
+Read the summary and pick a small check. Confirm current activity on the linked issue before claiming it.
+An empty shelf is a valid result.
+
+The read-only job has a five-minute timeout. Only the collector gets the built-in GitHub token.
+There are no model requests, Copilot secrets, scheduled runs, write actions or published files.
+The summary is visible to anyone who can see the run.
+
+Within the collector’s eight candidates, each shelf favors mentions of false passes, then
+expected and actual results, then numbered steps. Newer timestamps and descending IDs
+break ties. These are text clues, not verified reproductions. Up to three cards per shelf
+pass through the existing validator. Only the collector supplies source links.
+
+For an offline preview of an existing collector snapshot, use
+`python3 tools/triage/deterministic.py DIRECTORY` where DIRECTORY contains the collector’s
+`evidence.json`. Run the offline tests with `python3 -m unittest discover -s tools/triage -v`.
+
+## Separate Copilot pilot
+
+The following instructions apply only to the original AI workflow.
+
 Manual-only. Nothing goes to GitHub Issues or the published register.
 The Actions summary is advisory. It never asserts a deployment or a fresh runtime reproduction.
 
