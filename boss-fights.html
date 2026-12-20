@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tokenmaxxing? · MutinyBIM boss fights</title>
+<style>
+:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;font:1rem/1.55 system-ui,sans-serif}
+main{max-width:48rem;margin:auto;padding:1.25rem}h1,h2{line-height:1.15}h2{margin-top:2.5rem;padding-top:.65rem;border-top:1px solid}
+nav{line-height:2;overflow-wrap:anywhere}a:focus-visible{outline:2px solid;outline-offset:3px}
+</style></head>
+<body><main><p><a href="./">Back to the Ideas Register</a></p>
+<h1>Tokenmaxxing? Ten MutinyBIM boss fights</h1>
+<p>Got time left on your AI subscription? Give a strong agent <strong>one boss fight</strong>, turn up reasoning, and come back in about an hour. “Make no mistakes” means show your evidence, not claim certainty. A tight reproducer or a proved gap counts as a win.</p>
+<p><strong>Start here:</strong> Pin <a href="https://github.com/permitzip/mutinybim">upstream main</a> before touching anything. Use synthetic or already-public models. Check the linked issue or PR for active work; don&#x27;t open a competing lane. For <strong>DESIGN FIRST</strong>, return a fixture and a decision note, not an implementation. Work in scratch by default. No push, deployment, new dependency or new solver is part of the challenge.</p>
+<p><strong>Return:</strong> Pinned SHA, one runnable command or a precise blocker, expected vs actual, one negative control, and the narrowest next action. Keep unknowns visible. Scope the PR before adding more code.</p>
+<p><strong>First pick:</strong> IDEA-298 for a geometry boss fight. For a live upstream lane, help <a href="https://github.com/permitzip/mutinybim/pull/1405">the existing overhead-door draft #1405</a> prove the high-lift headroom case without making a curved-track claim.</p>
+<nav aria-label="Jump to a boss fight"><a href="#idea-298">IDEA-298</a> · <a href="#idea-33">IDEA-33</a> · <a href="#idea-53">IDEA-53</a> · <a href="#idea-194">IDEA-194</a> · <a href="#idea-244">IDEA-244</a> · <a href="#idea-264">IDEA-264</a> · <a href="#idea-285">IDEA-285</a> · <a href="#idea-393">IDEA-393</a> · <a href="#idea-426">IDEA-426</a> · <a href="#idea-9">IDEA-9</a></nav>
+<h2 id="idea-298">IDEA-298 · The door writes its own spec</h2>
+<p><strong>GO · bounded prototype</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-298">Register row</a> · <a href="https://github.com/permitzip/mutinybim/pull/883">#883</a></p>
+<p><strong>Fight.</strong> Use one native fixed-axis leaf, one adjustable jamb, and one named obstruction. Sweep pivot setback and leaf width across a small deterministic grid. Call the first-contact checker from upstream PR #883 instead of writing a new solver.</p>
+<p><strong>Win.</strong> Deliver a feasibility map with Clear, Blocked, and Not checked distinct. Independently verify one pair that straddles the boundary and show the obstacle and contact bracket. Delete its usable body or a required datum and show why the map won&#x27;t certify that case.</p>
+<p><strong>Fence.</strong> No five-door product spec, compound hinges, or compliance claims. A sampled grid is not proof between design points.</p>
+<h2 id="idea-33">IDEA-33 · The fan that follows its curb</h2>
+<p><strong>GO · native fixture; avoid overlapping PRs</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-33">Register row</a> · <a href="https://github.com/permitzip/mutinybim/pull/1480">#1480</a> · <a href="https://github.com/permitzip/mutinybim/pull/1590">#1590</a> · <a href="https://github.com/permitzip/mutinybim/pull/1707">#1707</a></p>
+<p><strong>Fight.</strong> Author one curb, its fan, and a control fan on a different host. Move only the first curb by a declared offset. Use the existing native host/placement path; if the model cannot express the relation, show the smallest gap.</p>
+<p><strong>Win.</strong> Report before/after IDs and transforms. The first fan follows exactly, the control does not move, and save/reopen preserves the relationship. Remove the curb and show a named missing host rather than silently falling back to a level.</p>
+<p><strong>Fence.</strong> No linked-roof height fix or automatic rehosting. PR #1707 already addresses the linked seat warning.</p>
+<h2 id="idea-53">IDEA-53 · The wash bay that drains</h2>
+<p><strong>DESIGN FIRST · one-bay evidence</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-53">Register row</a> · <a href="https://github.com/permitzip/mutinybim/issues/822">#822</a></p>
+<p><strong>Fight.</strong> Put a trench drain and a declared outlet in a synthetic wash bay. Compare a simple hand-calculated 1% fall with the smallest native model you can express. Put the proposed ownership of fall, depression, and outlet in the existing design discussion.</p>
+<p><strong>Win.</strong> Return a section, two expected elevations and a trace from drain to outlet. Reverse the fall and disconnect the outlet in separate controls; don&#x27;t let either read as good.</p>
+<p><strong>Fence.</strong> No new stored fields before the design decision, no flow or capacity claim, and no interceptor sizing.</p>
+<h2 id="idea-194">IDEA-194 · Who owns the space above the ceiling?</h2>
+<p><strong>GO · one reservation</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-194">Register row</a> · <a href="https://github.com/permitzip/mutinybim/pull/1337">#1337</a></p>
+<p><strong>Fight.</strong> Add a named cable-service envelope above one ceiling beside a duct. Move only the envelope across the ceiling zone boundary and include a second, unrelated reservation as a control.</p>
+<p><strong>Win.</strong> Report a before/after section and a witness naming both volumes. Show that the touched ceiling answer changes and the control does not. Delete the envelope geometry and withhold the result.</p>
+<p><strong>Fence.</strong> Not a new cross-trade rules engine. Don&#x27;t reuse a dedicated-panel-space result as proof for this case.</p>
+<h2 id="idea-244">IDEA-244 · The stair and the steel</h2>
+<p><strong>GO · geometry fixture</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-244">Register row</a></p>
+<p><strong>Fight.</strong> Build a synthetic stair with two explicitly identified stringers. Compare declared stringer endpoints to the intended support line in one shared frame. Move one end a known distance outside a stated tolerance.</p>
+<p><strong>Win.</strong> Name the stringer, end, direction, and distance. Rotate the complete assembly and keep the verdict. Remove a support reference and show Not checked, not a snap to the origin.</p>
+<p><strong>Fence.</strong> No stair code determination, connection design, or structural capacity claim.</p>
+<h2 id="idea-264">IDEA-264 · Four points or it didn&#x27;t align</h2>
+<p><strong>GO · registration receipt</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-264">Register row</a> · <a href="https://github.com/permitzip/mutinybim/pull/1558">#1558</a></p>
+<p><strong>Fight.</strong> Use four corresponding, well-spaced control points on a plan and its model. Fit the smallest justified alignment; keep one correction path that catches a bad control point or scale mismatch.</p>
+<p><strong>Win.</strong> Return original units, fit assumptions, per-point residuals and the maximum. Move one control point independently and show a visibly worse residual; don&#x27;t silently drop it. Test the same alignment on one independently held point.</p>
+<p><strong>Fence.</strong> Reuse PDF linking/calibration. No new parser or claim that an alignment meets a survey tolerance.</p>
+<h2 id="idea-285">IDEA-285 · The finish schedule from one source</h2>
+<p><strong>DESIGN FIRST · one room and one control</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-285">Register row</a> · <a href="https://github.com/permitzip/mutinybim/pull/1499">#1499</a> · <a href="https://github.com/permitzip/mutinybim/issues/904">#904</a></p>
+<p><strong>Fight.</strong> Reuse project-local material records for one room finish. Compare a proposed room-owned value against a neighbouring control room; demonstrate the schedule and intended IFC mapping from that one source.</p>
+<p><strong>Win.</strong> Change the first room&#x27;s finish only. Its row changes after save/reopen; the neighbouring row and gross slab/thermal boundary stay put. If native ownership or IFC mapping isn&#x27;t there, identify the missing seam instead of inventing finish slabs.</p>
+<p><strong>Fence.</strong> No second materials catalogue, partition-face rollout, or new storage without settling #904.</p>
+<h2 id="idea-393">IDEA-393 · The skylight that knows its shaft</h2>
+<p><strong>DESIGN FIRST · read the roof</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-393">Register row</a> · <a href="https://github.com/permitzip/mutinybim/issues/822">#822</a> · <a href="https://github.com/permitzip/mutinybim/pull/1685">#1685</a></p>
+<p><strong>Fight.</strong> At fixed skylight and ceiling reference points, read roof surfaces for one opening position on three declared pitches. Cross-check the depth from a hand section.</p>
+<p><strong>Win.</strong> Report the three source elevations and depths. Move to an ambiguous or missing roof surface and show what cannot be chosen. Make a roof cut an explicit follow-on only if upstream ownership is agreed.</p>
+<p><strong>Fence.</strong> Don&#x27;t claim a native skylight or IFC round trip from a depth report. #1685 concerns unfilled wall and slab openings.</p>
+<h2 id="idea-426">IDEA-426 · A correction is not demolition</h2>
+<p><strong>GO · lineage evidence</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-426">Register row</a> · <a href="https://github.com/permitzip/mutinybim/pull/1694">#1694</a></p>
+<p><strong>Fight.</strong> Use one existing wall in a synthetic house. Compare an in-place survey correction with a renovation that retires the old wall and introduces a linked replacement. Try the same review after save/reopen.</p>
+<p><strong>Win.</strong> Return a before/after ledger. The correction retains identity and creates no demolition. Renovation names both identities and the intended link, or returns a precise gap if native storage can&#x27;t record it.</p>
+<p><strong>Fence.</strong> No new generic event store and no confusing better diff labels with persistent lineage.</p>
+<h2 id="idea-9">IDEA-9 · The generator deduct alternate</h2>
+<p><strong>GO · decision delta</strong> · <a href="https://5hyycjb77y.github.io/mutinybim-ideas/#idea-9">Register row</a> · <a href="https://github.com/permitzip/mutinybim/pull/1531">#1531</a> · <a href="https://github.com/permitzip/mutinybim/pull/1678">#1678</a></p>
+<p><strong>Fight.</strong> Model one synthetic base scope with one generator and declared standby loads. Compare base versus one deduct alternate, leaving the normal supply and one unrelated scope item unchanged.</p>
+<p><strong>Win.</strong> List what leaves standby, what remains served and which records underpin the diff. Add a missing source control that says Not checked rather than zero. Return one repeatable report from the same declared revision pair.</p>
+<p><strong>Fence.</strong> No estimator, automatic bid pricing, or claim that the electrical system is suitable for installation.</p>
+</main></body></html>
