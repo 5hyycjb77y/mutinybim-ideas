@@ -13,6 +13,8 @@ Link one idea with `#idea-<number>`, ideas without a known claim or reviewed rou
 
 Each idea row shows what was found on GitHub: *in PR*, *built, queued*, *claimed*, *landed* or *starter issue*. A landed PR means something merged that mentions the idea, not that the idea is finished. Reviewed entries show separate **Implementation**, **Assignment** and **Next step** fields. Review and claims dates are separate; no claim seen does not guarantee availability.
 
+Use [Repo links](https://5hyycjb77y.github.io/mutinybim-ideas/#repo-links) or [Colab notebooks](https://5hyycjb77y.github.io/mutinybim-ideas/#colab) to browse the curated source links. Each expanded idea shows what its pinned references cover. Keep these in `repo-links.js`, separate from the generated register, implementation notes, and claims. A related source or prototype does not mean the idea shipped.
+
 Looking for a scoped agent challenge? See [Tokenmaxxing? Ten boss fights](BOSS-FIGHTS.md).
 
 This repo holds the built page and a small review overlay (`editorial.js`). Keep editorial updates in the overlay so the generated idea data and claim history stay intact. It is regenerated from the register and pushed when the register changes, so please don't send pull requests against `index.html`; open an issue or bring ideas to the upstream repo's discussions instead.
