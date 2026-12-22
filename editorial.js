@@ -1,7 +1,7 @@
 // Reviewed notes supplement the generated register and claim snapshot.
 window.MUTINY_EDITORIAL = {
-  "date": "20 Dec 2026",
-  "upstream": "825200bd90a7256ac52fbb600b6cd7bcf96807b0",
+  "date": "22 Dec 2026",
+  "upstream": "42feefa96bed6b9e8d177113ba55c62a29d77298",
   "rows": {
     "1": {
       "implementation": "Partial",
@@ -130,10 +130,21 @@ window.MUTINY_EDITORIAL = {
         ]
       ]
     },
+    "78": {
+      "implementation": "First slice shipped",
+      "assignment": "Landed",
+      "next": "Piles and caps now model/export as IfcPile/IfcFooting; no default pile length or cap thickness. Grade beams, slab-on-grade and capacity/uplift remain separate.",
+      "refs": [
+        [
+          "PR",
+          991
+        ]
+      ]
+    },
     "90": {
       "implementation": "Partial",
-      "assignment": "Active PR",
-      "next": "Attributed grid ingestion and coverage landed in two companion PRs. Reconcile the older DEM PR with main and isolate live-provider verification. Units, contours and broader terrain export stay separate.",
+      "assignment": "Tracked",
+      "next": "#1550 closed superseded; attributed ingestion and incomplete-grid refusal landed. Check #1517 for live-provider density beyond fixed 7×7; contour, units and export are separate.",
       "refs": [
         [
           "PR",
@@ -164,6 +175,21 @@ window.MUTINY_EDITORIAL = {
         ]
       ]
     },
+    "181": {
+      "implementation": "Partial",
+      "assignment": "Tracked",
+      "next": "Starter #752 was closed as completed for slab face datum documentation; #976 checks the upper arrival slab. Lower support/riser connections remain separate. Do not reissue the closed starter.",
+      "refs": [
+        [
+          "Issue",
+          752
+        ],
+        [
+          "PR",
+          976
+        ]
+      ]
+    },
     "194": {
       "implementation": "Narrow candidate",
       "assignment": "Not verified",
@@ -186,6 +212,32 @@ window.MUTINY_EDITORIAL = {
         ]
       ]
     },
+    "237": {
+      "implementation": "First slice shipped",
+      "assignment": "Landed",
+      "next": "checks.compareRegisters joins supplied schedules by mark, reports agree/differ/one-side-only and refuses duplicate/missing keys. The reader and sheet issue/feedback loop remain separate.",
+      "refs": [
+        [
+          "PR",
+          1762
+        ]
+      ]
+    },
+    "256": {
+      "implementation": "First slice shipped",
+      "assignment": "Landed",
+      "next": "Duplicate-footprint and duplicate-run checks and touched-pair preview shipped. Review candidates; no automatic deletions or all-category proof.",
+      "refs": [
+        [
+          "PR",
+          1792
+        ],
+        [
+          "Issue",
+          931
+        ]
+      ]
+    },
     "285": {
       "implementation": "Design first",
       "assignment": "Design discussion",
@@ -201,14 +253,33 @@ window.MUTINY_EDITORIAL = {
         ]
       ]
     },
+    "286": {
+      "implementation": "Partial",
+      "assignment": "Tracked",
+      "next": "Saved straight slider, named poses and on-demand checking shipped. Compound chains, coupled joints, dynamic exporters and all-poses proof are not implied.",
+      "refs": [
+        [
+          "PR",
+          1719
+        ],
+        [
+          "PR",
+          883
+        ]
+      ]
+    },
     "292": {
       "implementation": "Partial",
       "assignment": "Tracked",
-      "next": "Native rigid slides and fixed-axis swings can report continuous first contact in scope. The remaining challenge is compound or curved-track motion, with unsupported geometry left Not checked.",
+      "next": "Rigid slide/fixed swing first contact and saved straight slider shipped. #1405 static keep-outs are not motion proof. Next one curved-track geometric witness with unsupported ranges named.",
       "refs": [
         [
           "PR",
           883
+        ],
+        [
+          "PR",
+          1719
         ],
         [
           "PR",
@@ -229,8 +300,8 @@ window.MUTINY_EDITORIAL = {
     },
     "329": {
       "implementation": "Partial",
-      "assignment": "Active draft",
-      "next": "Help the existing sectional-door draft exercise a high-lift headroom intrusion without a track-steel clash. Curved-track checking is a follow-on.",
+      "assignment": "Tracked",
+      "next": "Native sectional high-lift static keep-outs shipped. Curved-track travel, rolling/four-fold and non-generic sizing are still separate; coordinate on #454.",
       "refs": [
         [
           "Issue",
@@ -250,6 +321,21 @@ window.MUTINY_EDITORIAL = {
         [
           "Issue",
           822
+        ]
+      ]
+    },
+    "394": {
+      "implementation": "First slice shipped",
+      "assignment": "Landed",
+      "next": "Pocket doors and cased passages now draw in plan/3D, schedule and IFC. Use released example; no moving-leaf clearance claim.",
+      "refs": [
+        [
+          "PR",
+          1845
+        ],
+        [
+          "Issue",
+          931
         ]
       ]
     },
@@ -332,6 +418,40 @@ window.MUTINY_EDITORIAL = {
         [
           "PR",
           1664
+        ]
+      ]
+    },
+    "543": {
+      "implementation": "Partial",
+      "assignment": "Tracked",
+      "next": "Explicit custom vehicle and optional trailer now work at read-time, without preset fallback or persisted custom line options. Compare a single route with the certified Moves evaluator before claiming parity.",
+      "refs": [
+        [
+          "PR",
+          1713
+        ],
+        [
+          "Issue",
+          1533
+        ]
+      ]
+    },
+    "556": {
+      "implementation": "Partial",
+      "assignment": "Tracked",
+      "next": "Sampled grading surface checks and custom vehicle read-time landed. TIN diagonal crossing regression shows equal endpoints can differ inside. Test adaptive coverage or crest without claiming continuous ground contact or truck physics.",
+      "refs": [
+        [
+          "PR",
+          1529
+        ],
+        [
+          "PR",
+          1713
+        ],
+        [
+          "PR",
+          1836
         ]
       ]
     }
