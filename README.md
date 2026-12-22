@@ -15,6 +15,6 @@ Each idea row shows what was found on GitHub: *in PR*, *built, queued*, *claimed
 
 Use [Repo links](https://5hyycjb77y.github.io/mutinybim-ideas/#repo-links) or [Colab notebooks](https://5hyycjb77y.github.io/mutinybim-ideas/#colab) to browse the curated source links. Each expanded idea shows what its pinned references cover. Keep these in `repo-links.js`, separate from the generated register, implementation notes, and claims. A related source or prototype does not mean the idea shipped.
 
-Looking for a scoped agent challenge? See [Tokenmaxxing? Ten boss fights](BOSS-FIGHTS.md).
+Pick a lane: [First-PR board — ten small wins](STARTER-BOARD.md) or [Tokenmaxxing? Ten boss fights](BOSS-FIGHTS.md). Both cover all ten disciplines with pinned source links, a runnable first step and explicit controls. The boards are also available as [starter-board](https://5hyycjb77y.github.io/mutinybim-ideas/starter-board.html) and [boss-fights](https://5hyycjb77y.github.io/mutinybim-ideas/boss-fights.html) pages. Claims are a snapshot, not a reservation: check upstream before starting.
 
 This repo holds the built page and a small review overlay (`editorial.js`). Keep editorial updates in the overlay so the generated idea data and claim history stay intact. It is regenerated from the register and pushed when the register changes, so please don't send pull requests against `index.html`; open an issue or bring ideas to the upstream repo's discussions instead.
